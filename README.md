@@ -219,27 +219,27 @@ Contributions are welcome.
 git checkout -b feature/new-feature
 ```
 
-3. Commit your changes
+1. Commit your changes
 
 ```bash
 git commit -m "Add new feature"
 ```
 
-4. Push to GitHub
+1. Push to GitHub
 
 ```bash
 git push origin feature/new-feature
 ```
 
-5. Open a Pull Request
+1. Open a Pull Request
 
 ---
 
 ## 👨‍💻 Author
 
-**Sujan**
+**Sujan L R**
 
-GitHub: https://github.com/sujan9902
+GitHub: <https://github.com/sujan9902>
 
 ---
 
