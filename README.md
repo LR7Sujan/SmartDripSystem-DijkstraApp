@@ -1,7 +1,5 @@
 # 💧 SmartDripSystem-DijkstraApp
 
-<div align="center">
-
 ## 🌱 Smart Drip Irrigation System
 
 ### Intelligent Water Distribution Optimization Using Dijkstra's Algorithm
@@ -12,8 +10,6 @@ A modern web application that simulates and optimizes irrigation networks throug
 ![Vite](https://img.shields.io/badge/Vite-Frontend-purple?logo=vite)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?logo=javascript)
 ![Algorithm](https://img.shields.io/badge/Dijkstra-Shortest_Path-success)
-
-</div>
 
 ---
 
