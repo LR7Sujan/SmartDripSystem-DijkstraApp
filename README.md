@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🌱 Smart Drip Irrigation System
+## 🌱 Smart Drip Irrigation System
 
 ### Intelligent Water Distribution Optimization Using Dijkstra's Algorithm
 
@@ -175,15 +175,15 @@ npm run lint
 
 ### Dashboard
 
-*Add application screenshots here*
+> *Add application screenshots here.*
 
 ### Irrigation Network
 
-*Add graph visualization screenshot here*
+> *Add graph visualization screenshot here.*
 
 ### Shortest Path Results
 
-*Add optimization result screenshot here*
+> *Add optimization result screenshot here.*
 
 ---
 
@@ -237,24 +237,13 @@ git push origin feature/new-feature
 
 ## 👨‍💻 Author
 
-**Sujan L R**
-
-GitHub: <https://github.com/sujan9902>
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
+* **Author**: Sujan L R
+* **GitHub**: <https://github.com/sujan9902>
 
 ---
-
-<div align="center">
 
 ### 💧 Smarter Irrigation Through Intelligent Algorithms
 
 Built with React, Vite, and Dijkstra's Algorithm 🌱
 
 ⭐ Star this repository if you found it useful.
-
-</div>
